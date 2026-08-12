@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Sarah Sair </h1>
-<h3 align="center">Generative AI & LLM Engineer | Systems Architect</h3>
+<h3 align="center">Generative AI & LLM Engineer </h3>
 
 <p align="center">
   <em>"Most AI demos break. I build the systems that don't."</em>
@@ -13,7 +13,7 @@
 
 ### 🧭 About Me
 
-I spent 13+ years building IT infrastructure before moving into AI — and that background shapes everything about how I work. I don't just build things that demo well; I build things that hold up under edge cases, under load, and over time.
+I spent 10+ years building IT infrastructure before moving into AI  and that background shapes everything about how I work. I don't just build things that demo well; I build things that hold up under edge cases, under load, and over time.
 
 Right now, I'm focused on **LLM systems**, **RAG pipelines**, and the **evaluation infrastructure** that makes AI actually trustworthy in production.
 
