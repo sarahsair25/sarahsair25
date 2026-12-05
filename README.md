@@ -1,5 +1,9 @@
 <h1 align="center">Hi, I'm Sarah Sair </h1>
-<h3 align="center">Generative AI & LLM Engineer </h3>
+<h3 align="center">Generative AI &  Data Engineer
+
+"Most AI demos break. I build the systems that don't."
+
+📍 Chicago, IL · LLM Systems · RAG · Prompt Engineering · AI Automation · Data Engineering </h3>
 
 <p align="center">
   <em>"Most AI demos break. I build the systems that don't."</em>
@@ -13,37 +17,36 @@
 
 ### 🧭 About Me
 
-I spent 10+ years building IT infrastructure before moving into AI  and that background shapes everything about how I work. I don't just build things that demo well; I build things that hold up under edge cases, under load, and over time.
+I build and evaluate LLM applications in Python and SQL: RAG pipelines, prompt frameworks, and the data pipelines that feed them. For 10+ years I've also run my own digital media production end to end, building a 400K+ multi-platform audience through strategy, production, publishing, and analytics. That's where my habit of owning work from idea to launch, and measuring what happens after, comes from.
+Since 2024 I've applied that mindset to Generative AI. I care most about evaluation: knowing whether an LLM system is actually working, not just whether it demos well.
 
-Right now, I'm focused on **LLM systems**, **RAG pipelines**, and the **evaluation infrastructure** that makes AI actually trustworthy in production.
-
+Currently working toward Azure AI Engineer Associate (AI-102).
 ---
 
 ### 🛠️ What I Work On
 
 **LLM Systems & Prompt Engineering**
-Few-shot, Chain-of-Thought, and ReAct prompting · RAG pipelines with retrieval, grounding & structured output · LLM evaluation frameworks, hallucination detection, and benchmarking across GPT-4, Claude, LLaMA, and Gemini
+Few-shot, chain-of-thought, and ReAct prompting · RAG with retrieval, grounding, and structured output · LLM evaluation and hallucination analysis across GPT-4, Claude, Gemini, and LLaMA
 
 **AI Automation & Systems Design**
-End-to-end workflow automation in Python · Multi-step AI pipelines designed for real-world failure modes · Human-in-the-loop (HITL) architectures · Prompt chaining with structured reasoning
+End-to-end workflow automation in Python · Multi-step AI pipelines · Human-in-the-loop review · Prompt chaining
 
 **Data Engineering & Analytics**
-SQL analytics systems in PostgreSQL and SQL Server · ETL pipelines, star schema modeling, KPI design · Cohort analysis, retention modeling, Power BI dashboards with DAX
+SQL in PostgreSQL and SQL Server · ETL pipelines · Star schema modeling · Cohort and retention analysis · Power BI dashboards with DAX
 
 **Machine Learning**
-Classification, regression, and clustering with scikit-learn · Feature engineering, model evaluation, fraud detection, and churn prediction pipelines
+Classification, regression, and clustering with scikit-learn · Feature engineering and model evaluation
 
 ---
 
 ### 📊 Impact by the Numbers
 
-| What Changed | By How Much |
-|---|---|
-| Manual work eliminated | ~70% |
-| Hallucination rate reduced | ~40% |
-| Pipeline turnaround time | ~60% faster |
-| Reporting time saved | ~50% |
-| Average F1-Score | 0.85+ |
+| What Changed                                                  | By How Much |
+
+|LLM output consistency (prompt frameworks)                      |  35%+ improvement|
+| Manual effort (LLM workflow integration)                       | 	50%+ reduction
+| Reporting and analysis time (SQL/Python automation)            | ~40% |
+| ML model accuracy (tuning and feature engineering)             | 20–30% improvement |
 
 ---
 
@@ -124,10 +127,10 @@ Rule-based chatbot using TF-IDF and cosine similarity, with a REST API backend a
 
 ### 🔬 Currently Building
 
-- Production-grade RAG systems with evaluation scoring
-- LLM workflow automation pipelines
-- ML monitoring and drift detection
-- Advanced prompt optimization frameworks
+- RAG systems with evaluation scoring
+- LLM workflow automation pipeline
+- Prompt optimization frameworks
+  
 
 ---
 
@@ -144,7 +147,7 @@ Rule-based chatbot using TF-IDF and cosine similarity, with a REST API backend a
 
 ### 💼 Open To
 
-Full-time remote roles in **Generative AI Engineering**, **Prompt Engineering**, **AI Systems Engineering**, **LLM Application Development**, and **Data Engineering**.
+ **Generative AI, LLM application, and AI/data engineering roles (full-time or contract).** 
 
 ---
 
