@@ -1,9 +1,6 @@
 <h1 align="center">Hi, I'm Sarah Sair </h1>
 <h3 align="center">Generative AI &  Data Engineer
 
-"Most AI demos break. I build the systems that don't."
-
-📍 Chicago, IL · LLM Systems · RAG · Prompt Engineering · AI Automation · Data Engineering </h3>
 
 <p align="center">
   <em>"Most AI demos break. I build the systems that don't."</em>
