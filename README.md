@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  📍 Chicago, IL &nbsp;·&nbsp; LLM Systems &nbsp;·&nbsp; RAG &nbsp;·&nbsp; Prompt Engineering &nbsp;·&nbsp; AI Automation &nbsp;·&nbsp; Data Engineering
+  📍 Chicago, IL &nbsp;·&nbsp; LLM Systems &nbsp;·&nbsp; Prompt Engineering &nbsp;·&nbsp; AI Automation &nbsp;·&nbsp; Data Engineering
 </p>
 
 ---
@@ -124,7 +124,7 @@ Rule-based chatbot using TF-IDF and cosine similarity, with a REST API backend a
 
 ### 🔬 Currently Building
 
-- RAG systems with evaluation scoring
+
 - LLM workflow automation pipeline
 - Prompt optimization frameworks
   
