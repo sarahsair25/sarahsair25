@@ -38,7 +38,7 @@ Classification, regression, and clustering with scikit-learn · Feature engineer
 
 ### 📊 Impact by the Numbers
 
-| What Changed                                                  | By How Much |
+| What Changed      and                                             By How Much |
 
 |LLM output consistency (prompt frameworks)                      |  35%+ improvement|
 | Manual effort (LLM workflow integration)                       | 	50%+ reduction
