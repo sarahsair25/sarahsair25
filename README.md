@@ -14,7 +14,7 @@
 
 ### 🧭 About Me
 
-I build and evaluate LLM applications in Python and SQL: RAG pipelines, prompt frameworks, and the data pipelines that feed them. For 10+ years I've also run my own digital media production end to end, building a 400K+ multi-platform audience through strategy, production, publishing, and analytics. That's where my habit of owning work from idea to launch, and measuring what happens after, comes from.
+I build and evaluate LLM applications in Python and SQL:  prompt frameworks, and the data pipelines that feed them. For 10+ years I've also run my own digital media production end to end, building a 400K+ multi-platform audience through strategy, production, publishing, and analytics. That's where my habit of owning work from idea to launch, and measuring what happens after, comes from.
 Since 2024 I've applied that mindset to Generative AI. I care most about evaluation: knowing whether an LLM system is actually working, not just whether it demos well.
 
 Currently working toward Azure AI Engineer Associate (AI-102).
