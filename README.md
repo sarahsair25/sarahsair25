@@ -23,7 +23,7 @@ Currently working toward Azure AI Engineer Associate (AI-102).
 ### 🛠️ What I Work On
 
 **LLM Systems & Prompt Engineering**
-Few-shot, chain-of-thought, and ReAct prompting · RAG with retrieval, grounding, and structured output · LLM evaluation and hallucination analysis across GPT-4, Claude, Gemini, and LLaMA
+Few-shot, chain-of-thought, and ReAct prompting · RAG with retrieval, grounding, and structured output · LLM evaluation and hallucination analysis across GPT-4, Claude and Gemini
 
 **AI Automation & Systems Design**
 End-to-end workflow automation in Python · Multi-step AI pipelines · Human-in-the-loop review · Prompt chaining
