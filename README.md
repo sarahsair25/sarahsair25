@@ -70,6 +70,14 @@ An AI-powered platform that analyzes resumes against job descriptions, generatin
 An end-to-end YouTube automation pipeline that automates the entire content lifecycle from idea generation to video publication, orchestrating Python, OpenAI GPT-4o, DALL·E 3, Whisper, Zapier, and the YouTube Data API. An AI-driven content generation workflow automatically produces video titles, scripts, descriptions, tags, AI-generated thumbnails, and subtitle files, eliminating repetitive manual content creation. Scheduled Zapier workflows integrated with OpenAI services and the YouTube Data API enable fully automated weekly publishing, and a modular, API-first architecture coordinates multiple AI services and external platforms into a scalable, low-cost system for consistently generating and publishing high-quality YouTube content.
 `Python` `OpenAI GPT-4o` `DALL·E 3` `Whisper` `Zapier` `YouTube Data API`
 
+                                                           
+**🔹 [Mobile AIAutomation-Pipeline](https://github.com/sarahsair25/Mobile-First-AI-Automation-Pipeline)**
+I built a mobile-friendly AI automation dashboard using React Native, Expo, and Replit. The application simulates an automated workflow that collects content from different sources, analyzes it using OpenAI's GPT-4o-mini API, and delivers the results through Slack and email.
+The dashboard allows users to manage data sources, monitor pipeline activity, view reports, and track previous runs.
+I designed the application with a modular structure that separates the user interface, AI services, data processing, and notification systems. It also uses local storage to maintain pipeline settings, activity logs, and execution history.
+`React Native`  `Expo` `JavaScript` `OpenAI API` `Slack Webhooks` `SMTP` `Replit`
+
+
 
 
 <details>
