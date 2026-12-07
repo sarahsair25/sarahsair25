@@ -55,17 +55,17 @@ Classification, regression, and clustering with scikit-learn · Feature engineer
 A full-stack React app integrated with the Anthropic Claude API that analyzes, scores, compares, and refines LLM prompts using structured metrics — clarity, specificity, robustness, efficiency, and alignment — instead of manual guesswork. Includes prompt versioning, head-to-head comparison workflows, hallucination-risk analysis, and AI-generated optimization suggestions across task types like RAG, summarization, reasoning, and extraction.
 `React 18` `JavaScript` `Tailwind CSS` `Anthropic Claude API` `Prompt Engineering` `AI Evaluation Systems`
 
-**🔹 [AI Personal Branding Assistant — AI-Powered Career & Brand Growth Platform](https://github.com/sarahsair25/AI-Personal-Branding-Assistant)**
+**🔹 [AI Personal Branding Assistant  AI-Powered Career & Brand Growth Platform](https://github.com/sarahsair25/AI-Personal-Branding-Assistant)**
 
 A full-stack AI personal branding platform that helps professionals optimize their LinkedIn presence, create platform-specific content, build portfolio case studies, and develop long-term audience growth strategies in one application. AI-driven workflows generate recruiter-optimized LinkedIn headlines, About sections, experience bullets, and skill recommendations, paired with a content engine that produces LinkedIn, X, Instagram, and newsletter posts with customizable tone, hashtag strategies, and A/B hook variations. Also includes an AI-powered portfolio case study builder and a 30/60/90-day audience growth roadmap, built on a scalable React architecture with a polished dark-mode UI.
 `React 18` `Anthropic Claude API` `CSS-in-JS` `AI Content Generation` `Personal Branding`
 
-**🔹 [AI Resume Optimizer & Cover Letter Generator — AI-Powered Career Application Tool](https://github.com/sarahsair25/AI-Resume-Optimizer-with-Cover-letter-Generator)**
+**🔹 [AI Resume Optimizer & Cover Letter Generator  AI-Powered Career Application Tool](https://github.com/sarahsair25/AI-Resume-Optimizer-with-Cover-letter-Generator)**
 
 An AI-powered platform that analyzes resumes against job descriptions, generating match scores, keyword gaps, missing skills, and actionable recommendations for more targeted applications. An ATS-focused optimization engine evaluates keyword alignment, relevance, impact, and formatting, turning generic bullet points into stronger, achievement-driven statements optimized for recruiter visibility. Also includes an AI cover letter generation workflow that combines resume data and job requirements into personalized, editable cover letters with instant regeneration and copy-to-clipboard functionality. Performance is optimized through Claude Haiku-powered PDF extraction, efficient token management, and lightweight text processing for fast parsing and responsive feedback.
 `React` `Anthropic Claude API` `Claude Haiku` `ATS Optimization` `PDF Extraction`
 
-**🔹 [YouTube AI Automation System — End-to-End AI Content Pipeline](https://github.com/sarahsair25/Youtube-AI-automation-System)**
+**🔹 [YouTube AI Automation System End-to-End AI Content Pipeline](https://github.com/sarahsair25/Youtube-AI-automation-System)**
 
 An end-to-end YouTube automation pipeline that automates the entire content lifecycle from idea generation to video publication, orchestrating Python, OpenAI GPT-4o, DALL·E 3, Whisper, Zapier, and the YouTube Data API. An AI-driven content generation workflow automatically produces video titles, scripts, descriptions, tags, AI-generated thumbnails, and subtitle files, eliminating repetitive manual content creation. Scheduled Zapier workflows integrated with OpenAI services and the YouTube Data API enable fully automated weekly publishing, and a modular, API-first architecture coordinates multiple AI services and external platforms into a scalable, low-cost system for consistently generating and publishing high-quality YouTube content.
 `Python` `OpenAI GPT-4o` `DALL·E 3` `Whisper` `Zapier` `YouTube Data API`
