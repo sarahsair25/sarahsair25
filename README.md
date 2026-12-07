@@ -70,10 +70,7 @@ An AI-powered platform that analyzes resumes against job descriptions, generatin
 An end-to-end YouTube automation pipeline that automates the entire content lifecycle from idea generation to video publication, orchestrating Python, OpenAI GPT-4o, DALL·E 3, Whisper, Zapier, and the YouTube Data API. An AI-driven content generation workflow automatically produces video titles, scripts, descriptions, tags, AI-generated thumbnails, and subtitle files, eliminating repetitive manual content creation. Scheduled Zapier workflows integrated with OpenAI services and the YouTube Data API enable fully automated weekly publishing, and a modular, API-first architecture coordinates multiple AI services and external platforms into a scalable, low-cost system for consistently generating and publishing high-quality YouTube content.
 `Python` `OpenAI GPT-4o` `DALL·E 3` `Whisper` `Zapier` `YouTube Data API`
 
-**🔹 [AI Automation Pipeline — AI-Powered Web Intelligence & Reporting Framework](https://github.com/sarahsair25/AI-Automation-Pipeline)**
 
-A production-ready automation framework that automates the complete workflow from web scraping and AI analysis to report generation and multi-channel delivery. An asynchronous web scraping engine built with httpx and BeautifulSoup concurrently extracts and cleans web content, feeding a modular AI analysis pipeline that leverages GPT-4o to generate structured insights — summaries, key points, sentiment, entities, and relevance scores — automatically transformed into polished HTML intelligence reports using Jinja2 templates. A scalable notification and monitoring system integrates SMTP/SendGrid, Slack Block Kit, APScheduler, and a React dashboard for scheduled report delivery, real-time notifications, and centralized access to historical reports through a clean, service-oriented architecture.
-`Python` `GPT-4o` `httpx` `BeautifulSoup` `Jinja2` `APScheduler` `React`
 
 <details>
 <summary><strong>More Projects</strong></summary>
