@@ -34,18 +34,6 @@ SQL in PostgreSQL and SQL Server · ETL pipelines · Star schema modeling · Coh
 **Machine Learning**
 Classification, regression, and clustering with scikit-learn · Feature engineering and model evaluation
 
----
-
-###  Impact by the Numbers
-
-| What Changed      and                                             By How Much |
-
-|LLM output consistency (prompt frameworks)                      |  35%+ improvement|
-| Manual effort (LLM workflow integration)                       | 	50%+ reduction
-| Reporting and analysis time (SQL/Python automation)            | ~40% |
-| ML model accuracy (tuning and feature engineering)             | 20–30% improvement |
-
----
 
 ###  Featured Projects
 
