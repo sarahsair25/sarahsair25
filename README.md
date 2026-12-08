@@ -14,7 +14,7 @@
 
 ###  About Me
 
-I build and evaluate LLM applications in Python and SQL:  prompt frameworks, and the data pipelines that feed them. For 10+ years I've also run my own digital media production end to end, building a 400K+ multi-platform audience through strategy, production, publishing, and analytics. That's where my habit of owning work from idea to launch, and measuring what happens after, comes from.
+I build and evaluate LLM applications in Python and SQL:  prompt frameworks and the data pipelines that feed them. For 10+ years, I've also run my own digital media production end to end, building a 400K+ multi-platform audience through strategy, production, publishing, and analytics. That's where my habit of owning work from idea to launch, and measuring what happens after, comes from.
 Since 2024 I've applied that mindset to Generative AI. I care most about evaluation: knowing whether an LLM system is actually working, not just whether it demos well.
 
 Currently working toward Azure AI Engineer Associate (AI-102).
@@ -59,7 +59,7 @@ An end-to-end YouTube automation pipeline that automates the entire content life
 `Python` `OpenAI GPT-4o` `DALL·E 3` `Whisper` `Zapier` `YouTube Data API`
 
                                                            
-**🔹 [Mobile AIAutomation-Pipeline](https://github.com/sarahsair25/Mobile-AI-Automation-Pipeline**
+**🔹 [Mobile AIAutomation-Pipeline](https://github.com/sarahsair25/Mobile-AI-Automation-Pipeline)**
 I built a mobile-friendly AI automation dashboard using React Native, Expo, and Replit. The application simulates an automated workflow that collects content from different sources, analyzes it using OpenAI's GPT-4o-mini API, and delivers the results through Slack and email.
 The dashboard allows users to manage data sources, monitor pipeline activity, view reports, and track previous runs.
 I designed the application with a modular structure that separates the user interface, AI services, data processing, and notification systems. It also uses local storage to maintain pipeline settings, activity logs, and execution history.
@@ -147,8 +147,7 @@ Rule-based chatbot using TF-IDF and cosine similarity, with a REST API backend a
   <p>
   <a href="https://linkedin.com/in/sarahsair/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> 
   <a href="mailto:sarahsair@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://gamma.app/docs/Sarah-Sair-l31sh2m84lg7q4l?mode=doc"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-</p>
+  
 </p>
 
 <p align="center"><em>Thanks for stopping by , always open to connecting on AI systems, RAG, and evaluation infrastructure.</em></p>
