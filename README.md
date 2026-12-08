@@ -12,7 +12,7 @@
 
 ---
 
-### 🧭 About Me
+###  About Me
 
 I build and evaluate LLM applications in Python and SQL:  prompt frameworks, and the data pipelines that feed them. For 10+ years I've also run my own digital media production end to end, building a 400K+ multi-platform audience through strategy, production, publishing, and analytics. That's where my habit of owning work from idea to launch, and measuring what happens after, comes from.
 Since 2024 I've applied that mindset to Generative AI. I care most about evaluation: knowing whether an LLM system is actually working, not just whether it demos well.
@@ -20,7 +20,7 @@ Since 2024 I've applied that mindset to Generative AI. I care most about evaluat
 Currently working toward Azure AI Engineer Associate (AI-102).
 ---
 
-### 🛠️ What I Work On
+###  What I Work On
 
 **LLM Systems & Prompt Engineering**
 Few-shot, chain-of-thought, and ReAct prompting · RAG with retrieval, grounding, and structured output · LLM evaluation and hallucination analysis across GPT-4, Claude and Gemini
@@ -36,7 +36,7 @@ Classification, regression, and clustering with scikit-learn · Feature engineer
 
 ---
 
-### 📊 Impact by the Numbers
+###  Impact by the Numbers
 
 | What Changed      and                                             By How Much |
 
@@ -47,7 +47,7 @@ Classification, regression, and clustering with scikit-learn · Feature engineer
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 
 **🔹 [AI-Powered Prompt Engineering Evaluation System](https://github.com/sarahsair25/Prompt-Engineering-Evaluation-system-)**
@@ -71,7 +71,7 @@ An end-to-end YouTube automation pipeline that automates the entire content life
 `Python` `OpenAI GPT-4o` `DALL·E 3` `Whisper` `Zapier` `YouTube Data API`
 
                                                            
-**🔹 [Mobile AIAutomation-Pipeline](https://github.com/sarahsair25/Mobile-First-AI-Automation-Pipeline)**
+**🔹 [Mobile AIAutomation-Pipeline](https://github.com/sarahsair25/Mobile-AI-Automation-Pipeline**
 I built a mobile-friendly AI automation dashboard using React Native, Expo, and Replit. The application simulates an automated workflow that collects content from different sources, analyzes it using OpenAI's GPT-4o-mini API, and delivers the results through Slack and email.
 The dashboard allows users to manage data sources, monitor pipeline activity, view reports, and track previous runs.
 I designed the application with a modular structure that separates the user interface, AI services, data processing, and notification systems. It also uses local storage to maintain pipeline settings, activity logs, and execution history.
